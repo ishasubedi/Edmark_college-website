@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toggle Menu</title>
+  <style>
+    body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Hamburger Button */
+.menu-btn {
+  width: 40px;
+  height: 40px;
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  cursor: pointer;
+  z-index: 2000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu-btn .bar {
+  width: 30px;
+  height: 3px;
+  background: white;
+  position: relative;
+  transition: 0.4s;
+}
+
+.menu-btn .bar::before,
+.menu-btn .bar::after {
+  content: "";
+  width: 30px;
+  height: 3px;
+  background: white;
+  position: absolute;
+  transition: 0.4s;
+}
+
+.menu-btn .bar::before {
+  top: -8px;
+}
+
+.menu-btn .bar::after {
+  top: 8px;
+}
+
+/* Sidebar Menu */
+.sidebar {
+  position: fixed;
+  left: -250px;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 80px 20px;
+  transition: left 0.4s ease;
+  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar h2 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 0;
+  color: #fff;
+  font-size: 18px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #ffd700;
+  letter-spacing: 1px;
+}
+
+.active {
+  left: 0;
+}
+
+.menu-open .bar {
+  background: transparent;
+}
+
+.menu-open .bar::before {
+  transform: rotate(45deg);
+  top: 0;
+}
+
+.menu-open .bar::after {
+  transform: rotate(-45deg);
+  top: 0;
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="menu-btn" id="menu-btn">
+    <div class="bar"></div>
+  </div>
+
+  <nav class="sidebar" id="sidebar">
+    <h2>Menu</h2>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Gallery</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <script >
+    
+// function toggleMenu() {
+//   document.getElementById("mobile-menu").classList.toggle("active");
+// }
+
+function toggleMenu() {
+  document.getElementById("sidebar").classList.toggle("active");
+  document.getElementById("menu-btn").classList.toggle("menu-open"); // for hamburger animation
+}
+
+document.getElementById("menu-btn").addEventListener("click", toggleMenu);
+  </script>
+
+  <!-- <script>
+function toggleMenu() {
+  // Only toggle the mobile sidebar
+  document.getElementById("sidebar").classList.toggle("active");
+
+  // Toggle hamburger animation
+  document.getElementById("menu-btn").classList.toggle("menu-open");
+}
+
+// Attach click event to hamburger button
+document.getElementById("menu-btn").addEventListener("click", toggleMenu);
+</script>
+ -->
+</body>
+</html>

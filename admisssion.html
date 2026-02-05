@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EdMark College Admission</title>
+  <link rel="stylesheet" href="admission.css">
+  <link rel="shortcut icon" href="./images/logo.jpeg" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="background-shapes">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Form Container -->
+  <section class="admission-section">
+    <div class="form-container">
+      <div class="logo">
+        <a href="home.html"><img src="./images/color-logo.png" alt="logo"></a>
+      </div>
+      <h3>Online Admission Form</h3>
+      <p class="subtext">Fill in the details carefully. All fields marked with * are mandatory.</p>
+
+      <form id="admissionForm">
+
+        <div class="grid-two">
+          <div class="input-group">
+            <label for="firstName">First Name </label>
+            <input type="text" id="firstName" placeholder="Isha" required>
+          </div>
+          <div class="input-group">
+            <label for="lastName">Last Name </label>
+            <input type="text" id="lastName" placeholder="Subedi" required>
+          </div>
+        </div>
+
+        <div class="grid-two">
+          <div class="input-group">
+            <label for="dob">Date of Birth </label>
+            <input type="date" id="dob" required>
+          </div>
+          <div class="input-group">
+            <label for="gender">Gender </label>
+            <select id="gender" required>
+              <option value="">Select</option>
+              <option>Female</option>
+              <option>Male</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="address">Address </label>
+          <textarea id="address" placeholder="Ward, Municipality, State" required></textarea>
+        </div>
+
+        <div class="grid-two">
+          <div class="input-group">
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" placeholder="98XXXXXXXX" required>
+          </div>
+          <div class="input-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="isha@example.com">
+          </div>
+        </div>
+
+        <div class="grid-two">
+          <div class="input-group">
+            <label for="course">Program </label>
+            <select id="course" required>
+              <option value="">Select program</option>
+              <option>BCA</option>
+              <option>BBS</option>
+              <option>BSW</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="shift">Preferred Shift</label>
+            <select id="shift">
+              <option value="">Select</option>
+              <option>Morning</option>
+              <option>Day</option>
+              <option>Evening</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-two">
+          <div class="input-group">
+            <label for="guardian">Guardian's Name</label>
+            <input type="text" id="guardian" required>
+          </div>
+          <div class="input-group">
+            <label for="guardianPhone">Guardian's Phone</label>
+            <input type="tel" id="guardianPhone">
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="photo">Upload Photo </label>
+          <input type="file" id="photo" accept="image/*" required>
+        </div>
+
+        <div class="input-group">
+          <label for="documents">Academic Documents</label>
+          <input type="file" id="documents" accept="application/pdf,image/*" multiple>
+        </div>
+
+        <div class="input-group">
+          <label for="notes">Additional Information</label>
+          <textarea id="notes" rows="4" placeholder="Anything else you'd like to tell us"></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-submit">Submit Application</button>
+        </div>
+
+        <p class="note">Need help? Contact <a href="mailto:admissions@edmark.edu.np">admissions@edmark.edu.np</a></p>
+
+      </form>
+    </div>
+  </section>
+
+  <script src="admission.js"></script>
+</body>
+</html>

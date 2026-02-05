@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore | Ed-Mark College</title>
+  <link rel="stylesheet" href="header-footer.css">
+  <link rel="stylesheet" href="explore.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div class="overlay" id="overlay"></div>
+    <div class="logo">
+      <a href="index.html"><img src="./images/color-logo.png" alt="logo"></a>
+    </div>
+    <button class="toggle-btn" id="menu-btn">&#9776;</button>
+    <div class="nav-link" id="menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li class="has-submenu">
+          <a href="#">Programs</a>
+          <ul class="submenu">
+            <li><a href="secondary.html">Secondary-level Programs</a></li>
+            <li><a href="intermediate.html">Plus-two Programs</a></li>
+            <li><a href="bachelor.html">Bachelor's Programs</a></li>
+            <li><a href="master.html">Master's Programs</a></li>
+          </ul>
+        </li>
+        <li class="has-submenu">
+          <a href="#">Admission</a>
+          <ul class="submenu">
+            <li><a href="admisssion.html" target="_blank">Admission Form</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Explore Ed-Mark College</h1>
+    <p>
+      Discover the excellence, dedication, and community spirit that make
+      <b>Ed-Mark College</b> one of Nepal’s leading educational institutions.
+    </p>
+  </section>
+
+  <!-- Principal Message -->
+  <section class="principal">
+    <div class="principal-content">
+      <img src="./images/principal-shiva adhikari.jpeg" alt="Principal of Ed-Mark College" />
+      <div class="message">
+        <h2>Message from Our Principal</h2>
+        <p>
+          “At <b>Ed-Mark College</b>, we believe education is not just about academic success
+          but also about nurturing character, leadership, and creativity. Our goal is to
+          create responsible global citizens who contribute meaningfully to society. We are
+          proud of our students and faculty for upholding our values of excellence and
+          integrity.”
+        </p>
+        <h4>– Principal, Ed-Mark College</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teachers Slider -->
+  <section class="teachers">
+    <h2>Meet Our Dedicated Faculty</h2>
+    <div class="slider-container">
+      <div class="slider">
+        <div class="teacher-card">
+          <img src="./images/sanjay.jpg" alt="Teacher 1" />
+          <h3>Mr. Sanjay Kumar Sha</h3>
+          <p>BCA Department</p>
+          <p class="quote">“Technology empowers the next generation of thinkers and innovators.”</p>
+        </div>
+        <div class="teacher-card">
+          <img src="./images/dipak adhikari.jpg" alt="Teacher 2" />
+          <h3>Mr. Dipak Adhikari</h3>
+          <p>BBS Department</p>
+          <p class="quote">“We inspire our students to think beyond textbooks and embrace creativity.”</p>
+        </div>
+        <div class="teacher-card">
+          <img src="./images/WhatsApp Image 2025-11-27 at 15.43.36_6906da43.jpg" alt="Teacher 3" />
+          <h3>Suzi Maharjhan</h3>
+          <p>Wisdom Academy</p>
+          <p class="quote">“Education teaches us patience, logic, and problem-solving for life.”</p>
+        </div>
+      </div>
+
+      <!-- Slider Dots -->
+      <div class="slider-dots">
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+      <!-- Slider Buttons -->
+      <button class="prev"><i class="fas fa-chevron-left"></i></button>
+      <button class="next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <h2>Join the Ed-Mark Community</h2>
+    <p>Be part of a learning environment where innovation meets excellence.</p>
+    <a href="admisssion.html" class="explore-btn">Apply for Admission</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <section class="container">
+      <section class="footer-top">
+        <section class="footer-col">
+          <img src="./images/logoo.png" alt="Ed-Mark College" class="footer-logo">
+          <p>Ed-Mark College is committed to academic excellence and holistic development, preparing students for global opportunities.</p>
+        </section>
+        <section class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="course.html">Courses</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </section>
+        <section class="footer-col">
+          <h4>Contact</h4>
+          <p>Kalanki, Kathmandu</p>
+          <p>Phone: 01-5225081 & 01-5225059</p>
+          <p>Email: <a href="mailto:info@edmark.edu.np">info@edmark.edu.np</a></p>
+          <p>Website: www.edmark.edu.com</p>
+        </section>
+      </section>
+
+      <section class="footer-social">
+        <h4 align="center">Follow Us On</h4>
+        <div class="icons">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </section>
+
+      <section class="footer-bottom">
+        &copy; 2025 Ed-Mark College. All rights reserved. | Design & Developed by 
+        <a href="https://www.facebook.com/isha.subedi.733" target="_blank">Isha Subedi</a>
+      </section>
+    </section>
+  </footer>
+
+  <!-- Slider JS -->
+  <script>
+    const sliderCards = document.querySelectorAll('.teacher-card');
+    const prevBtn = document.querySelector('.prev');
+    const nextBtn = document.querySelector('.next');
+    const dots = document.querySelectorAll('.dot');
+
+    let currentIndex = 0;
+
+    // Initialize
+    sliderCards[currentIndex].classList.add('active');
+    dots[currentIndex].classList.add('active');
+
+    function showSlide(index) {
+      sliderCards.forEach((card, i) => {
+        card.classList.remove('active');
+        if (i === index) card.classList.add('active');
+      });
+      dots.forEach((dot, i) => {
+        dot.classList.remove('active');
+        if (i === index) dot.classList.add('active');
+      });
+    }
+
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % sliderCards.length;
+      showSlide(currentIndex);
+    });
+
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + sliderCards.length) % sliderCards.length;
+      showSlide(currentIndex);
+    });
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        currentIndex = i;
+        showSlide(currentIndex);
+      });
+    });
+
+    // Auto slide every 5s
+    setInterval(() => {
+      currentIndex = (currentIndex + 1) % sliderCards.length;
+      showSlide(currentIndex);
+    }, 5000);
+  </script>
+</body>
+</html>
